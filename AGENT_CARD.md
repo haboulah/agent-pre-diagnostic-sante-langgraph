@@ -58,4 +58,4 @@ L'agent aide à orienter une demande de santé en langage naturel vers une répo
 
 ## Propriétaire
 
-À compléter : équipe LAB / projet.
+À compléter : Ahmed / Hassan.
