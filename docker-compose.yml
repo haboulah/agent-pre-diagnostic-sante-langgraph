@@ -1,0 +1,9 @@
+services:
+  prediag-sante:
+    build: .
+    container_name: prediag-sante-langgraph
+    ports:
+      - "${API_PORT:-8000}:8000"
+    env_file:
+      - .env
+    restart: unless-stopped

@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "pre_diag_sante": "./src/pre_diag_sante/graph.py:graph"
+  },
+  "env": ".env"
+}
